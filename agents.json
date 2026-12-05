@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T19:00:54Z",
+  "updated": "2026-12-05T20:00:28Z",
   "scheduler": "running",
   "system": {
     "memory_total_mb": 3911,
-    "memory_used_mb": 2032,
-    "memory_pct": 52.0,
+    "memory_used_mb": 2027,
+    "memory_pct": 51.8,
     "disk_used": "37G",
     "disk_total": "59G",
     "disk_pct": "65"
@@ -30,7 +30,7 @@
       "status": "running",
       "pid": 644512,
       "cpu": 0.0,
-      "memory_mb": 616.4
+      "memory_mb": 621.8
     },
     {
       "name": "Копирайтер",
@@ -41,7 +41,7 @@
       "status": "running",
       "pid": 644668,
       "cpu": 0.8,
-      "memory_mb": 862.8
+      "memory_mb": 834.6
     }
   ]
 }
