@@ -572,7 +572,6 @@ const ACCOUNTS = [
   { name:"ЮMoney",      letter:"Ю", color:"#5C16C5", textColor:"#fff", balance:0 },
 ];
 const CREDITS = [
-  { name:"Кредит",      bank:"Т-Банк",             icon:"💳", payment:3340,  remaining:0,     total:19990  },
   { name:"Рассрочка",   bank:"Халва",              icon:"🛒", payment:4154,  remaining:0,     total:49848  },
 ];
 const SUBS = [
@@ -681,8 +680,7 @@ function loadBalance() {
       ACCOUNTS.forEach((acc,i) => { if (b[acc.name] !== undefined) ACCOUNTS[i].balance = b[acc.name]; });
       renderAccounts();
       if (data.loans) {
-        if (data.loans.loan_kredit !== undefined)     CREDITS[0].remaining = data.loans.loan_kredit;
-        if (data.loans.loan_rassrochka !== undefined) CREDITS[1].remaining = data.loans.loan_rassrochka;
+        if (data.loans.loan_rassrochka !== undefined) CREDITS[0].remaining = data.loans.loan_rassrochka;
         renderCredits();
       }
     }).catch(()=>{});
