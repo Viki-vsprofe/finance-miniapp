@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-08T17:00:41Z",
+  "updated": "2026-12-08T18:00:16Z",
   "scheduler": "running",
   "system": {
     "memory_total_mb": 3911,
-    "memory_used_mb": 2099,
-    "memory_pct": 53.7,
+    "memory_used_mb": 2146,
+    "memory_pct": 54.9,
     "disk_used": "38G",
     "disk_total": "59G",
     "disk_pct": "67"
@@ -19,7 +19,7 @@
       "status": "running",
       "pid": 644669,
       "cpu": 0.8,
-      "memory_mb": 1023.0
+      "memory_mb": 1023.8
     },
     {
       "name": "Заботушка",
@@ -30,18 +30,18 @@
       "status": "running",
       "pid": 644512,
       "cpu": 0.0,
-      "memory_mb": 765.3
+      "memory_mb": 771.9
     },
     {
       "name": "Копирайтер",
       "icon": "✍️",
       "role": "Контент и соцсети",
       "bot": "@VikaTehnoBot",
-      "last_activity": "2026-12-08T15:42:49Z",
+      "last_activity": "2026-12-08T17:44:04Z",
       "status": "running",
       "pid": 644668,
       "cpu": 0.8,
-      "memory_mb": 843.2
+      "memory_mb": 896.7
     }
   ]
 }
