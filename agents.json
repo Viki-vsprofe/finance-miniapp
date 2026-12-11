@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:00:06Z",
+  "updated": "2026-12-11T15:00:36Z",
   "scheduler": "running",
   "system": {
     "memory_total_mb": 3911,
@@ -19,7 +19,7 @@
       "status": "running",
       "pid": 644669,
       "cpu": 0.9,
-      "memory_mb": 764.8
+      "memory_mb": 764.7
     },
     {
       "name": "Заботушка",
@@ -30,7 +30,7 @@
       "status": "running",
       "pid": 644512,
       "cpu": 0.0,
-      "memory_mb": 703.5
+      "memory_mb": 703.6
     },
     {
       "name": "Копирайтер",
