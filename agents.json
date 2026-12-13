@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-13T22:00:50Z",
+  "updated": "2026-12-13T23:00:25Z",
   "scheduler": "running",
   "system": {
     "memory_total_mb": 3911,
-    "memory_used_mb": 2180,
-    "memory_pct": 55.7,
+    "memory_used_mb": 2209,
+    "memory_pct": 56.5,
     "disk_used": "40G",
     "disk_total": "59G",
     "disk_pct": "70"
@@ -19,7 +19,7 @@
       "status": "running",
       "pid": 644669,
       "cpu": 1.0,
-      "memory_mb": 750.1
+      "memory_mb": 755.1
     },
     {
       "name": "Заботушка",
@@ -30,7 +30,7 @@
       "status": "running",
       "pid": 644512,
       "cpu": 0.0,
-      "memory_mb": 696.8
+      "memory_mb": 700.9
     },
     {
       "name": "Копирайтер",
@@ -41,7 +41,7 @@
       "status": "running",
       "pid": 644668,
       "cpu": 1.0,
-      "memory_mb": 928.5
+      "memory_mb": 945.5
     }
   ]
 }
