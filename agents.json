@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T09:00:25Z",
+  "updated": "2026-12-14T09:00:54Z",
   "scheduler": "running",
   "system": {
     "memory_total_mb": 3911,
@@ -19,7 +19,7 @@
       "status": "running",
       "pid": 644669,
       "cpu": 1.0,
-      "memory_mb": 863.5
+      "memory_mb": 864.0
     },
     {
       "name": "Заботушка",
