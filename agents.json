@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:00:24Z",
+  "updated": "2026-12-15T04:00:54Z",
   "scheduler": "running",
   "system": {
     "memory_total_mb": 3911,
@@ -30,7 +30,7 @@
       "status": "running",
       "pid": 644512,
       "cpu": 0.0,
-      "memory_mb": 648.9
+      "memory_mb": 648.8
     },
     {
       "name": "Копирайтер",
