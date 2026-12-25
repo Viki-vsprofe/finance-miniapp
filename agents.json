@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T05:00:37Z",
+  "updated": "2026-12-25T06:00:05Z",
   "scheduler": "running",
   "system": {
     "memory_total_mb": 3911,
-    "memory_used_mb": 2552,
-    "memory_pct": 65.3,
+    "memory_used_mb": 2101,
+    "memory_pct": 53.7,
     "disk_used": "45G",
     "disk_total": "59G",
     "disk_pct": "79"
@@ -15,22 +15,22 @@
       "icon": "🌸",
       "role": "Личный агент",
       "bot": "@VikiAITeambot",
-      "last_activity": "2026-12-25T04:49:51Z",
+      "last_activity": "2026-12-25T05:26:48Z",
       "status": "running",
       "pid": 644669,
       "cpu": 1.2,
-      "memory_mb": 1053.2
+      "memory_mb": 835.7
     },
     {
       "name": "Заботушка",
       "icon": "🍃",
       "role": "Личный уход",
       "bot": "@ZabotushkaBot",
-      "last_activity": null,
+      "last_activity": "2026-12-25T05:10:41Z",
       "status": "running",
-      "pid": 644512,
+      "pid": 2842769,
       "cpu": 0.0,
-      "memory_mb": 680.7
+      "memory_mb": 742.6
     },
     {
       "name": "Копирайтер",
@@ -41,7 +41,7 @@
       "status": "running",
       "pid": 644668,
       "cpu": 1.2,
-      "memory_mb": 1199.8
+      "memory_mb": 785.1
     }
   ]
 }
